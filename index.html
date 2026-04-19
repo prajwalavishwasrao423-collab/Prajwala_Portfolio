@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prajwala | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+<script src="https://kit.fontawesome.com/a2d9d6a64f.js" crossorigin="anonymous"></script>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Inter',sans-serif}
+body{background:#05070f;color:#fff;overflow-x:hidden}
+
+/* spacing improvements */
+section{
+  min-height:100vh;
+  padding:140px 20px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;   /* ✅ centers everything */
+  justify-content:center;
+  text-align:center;
+}
+
+/* NAVBAR */
+header{position:fixed;width:100%;top:0;display:flex;justify-content:center;padding:20px;z-index:1000}
+nav{background:rgba(255,255,255,0.05);padding:12px 30px;border-radius:40px;backdrop-filter:blur(12px)}
+nav a{margin:0 18px;text-decoration:none;color:#aaa;font-size:0.9rem;transition:0.3s}
+nav a:hover{color:#5eead4}
+
+/* HERO */
+.hero{display:flex;flex-direction:column;align-items:center;justify-content:center}
+.hero h1{font-size:4.2rem;font-weight:700;margin-bottom:20px;animation:fadeUp 1s ease}
+
+.gradient{background:linear-gradient(90deg,#5eead4,#6366f1,#a855f7);-webkit-background-clip:text;color:transparent}
+
+.tags{margin:25px 0;display:flex;gap:15px;flex-wrap:wrap;justify-content:center}
+.tags span{padding:10px 18px;border-radius:20px;background:rgba(255,255,255,0.08);font-size:0.85rem;transition:0.3s}
+.tags span:hover{background:#5eead4;color:#000;transform:scale(1.05)}
+
+.summary{margin-top:20px;color:#9ca3af;max-width:700px;line-height:1.8;animation:fadeUp 1.5s ease}
+
+/* BUTTONS */
+.btn{padding:12px 28px;border-radius:30px;border:none;margin:12px;cursor:pointer;font-weight:600;transition:0.3s}
+.primary{background:#fff;color:#000}
+.secondary{background:transparent;border:1px solid #555;color:#fff}
+.glow{background:linear-gradient(90deg,#6366f1,#a855f7);color:#fff}
+
+.btn:hover{transform:translateY(-5px);box-shadow:0 10px 30px rgba(94,234,212,0.3)}
+
+/* SECTIONS */
+.section-title{font-size:2.3rem;margin-bottom:40px;animation:fadeUp 1s ease}
+
+/* GRID */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:30px;margin-top:40px}
+.card{background:rgba(255,255,255,0.05);padding:25px;border-radius:20px;transition:0.4s;animation:fadeUp 1s ease}
+.card:hover{transform:translateY(-10px) scale(1.03);box-shadow:0 15px 40px rgba(0,0,0,0.6)}
+
+/* animations */
+@keyframes fadeUp{
+  from{opacity:0;transform:translateY(40px)}
+  to{opacity:1;transform:translateY(0)}
+}
+
+/* stars background */
+body::before{
+  content:"";
+  position:fixed;
+  width:100%;height:100%;
+  background:url('https://www.transparenttextures.com/patterns/stardust.png');
+  opacity:0.4;
+  z-index:-1;
+  animation:moveStars 60s linear infinite;
+}
+
+@keyframes moveStars{
+  from{background-position:0 0}
+  to{background-position:1000px 1000px}
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+<a href="#home">HOME</a>
+<a href="#internship">INTERNSHIP</a>
+<a href="#projects">PROJECTS</a>
+<a href="#education">EDUCATION</a>
+</nav>
+</header>
+
+<section id="home" class="hero">
+<h1>Hi, I am <span class="gradient">Prajwala.</span></h1>
+
+<div class="tags">
+<span>SOFTWARE</span>
+<span>DATA SCIENCE</span>
+<span>VLSI</span>
+</div>
+
+<p class="summary">
+E&Tc undergraduate specializing in VLSI and software development, data science. Proficient in Python, Data science and data analytics fundamentals with experience enhancing process efficiency in multinational environments
+</p>
+
+<div>
+<button class="btn primary" onclick="scrollToSection('certifications')">Certifications</button>
+<button class="btn primary" onclick="scrollToSection('education')">Contact</button>
+<button class="btn primary" onclick="scrollToSection('resume')">resume</button>
+</div>
+
+<!-- TECHNOLOGIES (moved to first page) -->
+<div class="tech-container" style="margin-top:30px;">
+<div class="tech-track">
+<span>Data Science</span>
+<span>Data Analyst</span>
+<span>HTML</span>
+<span>CSS</span>
+<span>JavaScript</span>
+<span>C++</span>
+<span>Python</span>
+<span>Django</span>
+<span>Flask</span>
+<span>MERN Stack</span>
+<span>ReactJS</span>
+<span>MySQL</span>
+<span>MongoDB</span>
+<span>PowerBI</span>
+<span>MS Excel</span>
+<span>GitHub</span>
+<span>NumPy</span>
+<span>Pandas</span>
+<span>Matplotlib</span>
+<span>Seaborn</span>
+<span>Scikit-learn</span>
+<span>VLSI</span>
+<span>Digital Electronics</span>
+</div>
+</div>
+
+</section>
+
+<section id="internship">
+<h2 class="section-title">Internship</h2>
+
+<div class="grid">
+
+<div class="card slide">
+<img src="https://media.licdn.com/dms/image/v2/D4D2DAQFUHnkXhfkx7A/profile-treasury-image-shrink_1280_1280/B4DZ2lQR..HIAQ-/0/1776594002354?e=1777201200&v=beta&t=iCH-DeB_rbYMJ6WcjvU3aWJKeOCuomOilhEskpp-ed0"style="width:100%;border-radius:15px;margin-bottom:15px;>
+
+<h3 style="font-size:1.4rem;margin-bottom:5px;color:#ee60ee;">IIT Bombay | Software Project Intern</h3>
+<p style="color:#1c88e0;margin-bottom:10px;"><b>Oct 2025 – March 2026</b></p>
+
+<ul style="text-align:left;line-height:1.7;color:#38c4e7;">
+<li>Worked in <b>Cyber Security</b> domain developing <b>Stego Shield Image Detection System</b>.</li>
+<li>Used <b>DWT (Discrete Wavelet Transform)</b> for secure image embedding.</li>
+<li>Built system using <b>Python (backend)</b> and <b>React (frontend)</b>.</li>
+<li>Implemented <b>steganography</b> to hide images securely within other images.</li>
+<li>Ensured secure decoding using <b>password-based authentication</b>.</li>
+<li>Focused on maintaining <b>data confidentiality & system efficiency</b>.</li>
+</ul>
+
+<div style="margin-top:15px;display:flex;flex-wrap:wrap;gap:10px;">
+<span class="tag">Python</span>
+<span class="tag">React</span>
+<span class="tag">Cyber Security</span>
+<span class="tag">DWT</span>
+</div>
+
+</div>
+
+<div class="card slide">
+<img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c" style="width:100%;border-radius:15px;margin-bottom:15px;">
+
+<h3 style="font-size:1.4rem;margin-bottom:5px;color:#a78bfa;">Squarcell Resource India Pvt. Ltd | Python Developer Intern</h3>
+<p style="color:#aaa;margin-bottom:10px;"><b>Jan 2026 – Feb 2026</b></p>
+
+<ul style="text-align:left;line-height:1.7;color:#cbd5f5;">
+<li>Developed applications using <b>Flask/Django</b>.</li>
+<li>Built <b>REST APIs</b> for data processing and integration.</li>
+<li>Worked with <b>NumPy, Pandas, Matplotlib</b>.</li>
+<li>Designed <b>data analysis pipelines</b>.</li>
+<li>Debugged and resolved <b>production-level issues</b>.</li>
+</ul>
+
+<div style="margin-top:15px;display:flex;flex-wrap:wrap;gap:10px;">
+<span class="tag">Flask</span>
+<span class="tag">Django</span>
+<span class="tag">Pandas</span>
+<span class="tag">APIs</span>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<style>
+.tag{
+padding:6px 12px;
+background:rgba(255,255,255,0.08);
+border-radius:20px;
+font-size:0.75rem;
+transition:0.3s;
+}
+.tag:hover{
+background:#5eead4;
+color:#000;
+}
+
+.slide{
+opacity:0;
+transform:translateX(-80px);
+transition:1s ease;
+}
+
+.slide.show{
+opacity:1;
+transform:translateX(0);
+}
+
+.card ul li{
+margin-bottom:8px;
+}
+</style>
+
+<script>
+const slides = document.querySelectorAll('.slide');
+window.addEventListener('scroll',()=>{
+slides.forEach(el=>{
+const pos = el.getBoundingClientRect().top;
+if(pos < window.innerHeight - 100){
+el.classList.add('show');
+}
+});
+});
+</script>
+
+<style>
+.tech-container{overflow:hidden;white-space:nowrap;margin-top:40px}
+.tech-track{display:inline-block;animation:scroll 15s linear infinite}
+.tech-track span{margin:0 25px;color:#aaa;font-size:0.95rem}
+@keyframes scroll{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+</style>
+
+<!-- CERTIFICATIONS -->
+<section id="certifications">
+<h2 class="section-title">Certifications</h2>
+
+<div style="max-width:900px;margin:auto;display:flex;flex-direction:column;gap:30px;">
+
+<div class="card edu" style="text-align:left;border-left:4px solid #5eead4;">
+<h3>Data Science – Ultimate Coding Platform</h3>
+<p style="color:#9ca3af;">2025</p>
+</div>
+
+<div class="card edu" style="text-align:left;border-left:4px solid #6366f1;">
+<h3>Oracle Database @AWS Architect Professional</h3>
+<p style="color:#9ca3af;">oracle2025</p>
+</div>
+
+<div class="card edu" style="text-align:left;border-left:4px solid #63f163;">
+<h3>VLSI - NSDC(National skill development certified)</h3>
+<p style="color:#9ca3af;">NSDC2025</p>
+</div>
+
+<div class="card edu" style="text-align:left;border-left:4px solid #a855f7;">
+<h3>Java Backend Development – MKCL</h3>
+<p style="color:#9ca3af;">2025 Certification</p>
+</div>
+
+</div>
+</section>
+<section id="projects">
+<h2 class="section-title">Projects</h2>
+
+<div class="projects-container">
+
+ <!-- ROW 1 -->
+  <div class="project-card">
+    <img src="https://images.unsplash.com/photo-1518770660439-4636190af475" class="project-img">
+    <div class="project-content">
+      <h3>Eye Gaze Assist Device</h3>
+      <p>OpenCV, Mediapipe, Django</p>
+      <ul>
+        <li>Real-time eye tracking system</li>
+        <li>Blink detection using EAR</li>
+      </ul>
+      <a href="https://github.com/prajwalavishwasrao423-collab/eye_gaze-assist-device" target="_blank">Explore</a>
+    </div>
+  </div>
+
+  <div class="project-card">
+    <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c" class="project-img">
+    <div class="project-content">
+      <h3>Stego Shield System</h3>
+      <p>DWT, Python, React</p>
+      <ul>
+        <li>Secure image embedding</li>
+        <li>Password protected decoding</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="project-card">
+    <img src="https://ai-marketinglabs.com/hubfs/Build%20production-ready%20RAG%20systems.jpeg" class="project-img">
+    <div class="project-content">
+      <h3>RAG Voice Assistant</h3>
+      <p>NLP, Whisper, Python</p>
+      <ul>
+        <li>Speech to text + embeddings</li>
+        <li>Semantic search answers</li>
+      </ul>
+      <a href="https://github.com/prajwalavishwasrao423-collab/Rag-video-asistant-system" target="_blank">Explore</a>
+    </div>
+  </div>
+
+  <!-- ROW 2 -->
+  <div class="project-card">
+    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71" class="project-img">
+    <div class="project-content">
+      <h3>Real Estate Dashboard</h3>
+      <p>Power BI, Pandas, ML </p>
+      <ul>
+        <li>Data analysis , Machine Learning &  visualization</li>
+        <li>Interactive dashboards</li>
+      </ul>
+      <a href="https://github.com/prajwalavishwasrao423-collab/gurgaon-housing-ML-project" target="_blank">Explore</a>
+    </div>
+  </div>
+
+  <div class="project-card">
+    <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d" class="project-img">
+    <div class="project-content">
+      <h3>Sentiment Analysis</h3>
+      <p>Python, NLP, ML</p>
+      <ul>
+        <li>Text classification system</li>
+        <li>Real dataset analysis</li>
+      </ul>
+      <a href="https://github.com/yourusername/sentiment" target="_blank">Explore</a>
+    </div>
+  </div>
+
+</div>
+</section>
+
+<style>
+
+.grid,
+.projects-container,
+section > div {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.projects-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;   /* ✅ forces horizontal centering */
+}
+
+.project-card {
+  background: rgba(255,255,255,0.05);
+  border-radius: 16px;
+  overflow: hidden;
+  transition: 0.3s;
+  display: flex;
+  flex-direction: column;
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+/* FIXED IMAGE SIZE */
+.project-img {
+  width: 100%;
+  height: 160px; /* 🔥 THIS FIXES BIG IMAGE ISSUE */
+  object-fit: cover;
+}
+
+/* CONTENT AREA */
+.project-content {
+  padding: 18px;
+  text-align: left;
+}
+
+.project-content h3 {
+  font-size: 1.1rem;
+  margin-bottom: 6px;
+  color: #5eead4;
+}
+
+.project-content p {
+  font-size: 0.8rem;
+  color: #9ca3af;
+  margin-bottom: 10px;
+}
+
+.project-content ul {
+  padding-left: 16px;
+  font-size: 0.8rem;
+  margin-bottom: 12px;
+  color: #cbd5f5;
+}
+
+/* BUTTON FIX (NO OVERLAP) */
+.project-content a {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  background: linear-gradient(90deg,#6366f1,#a855f7);
+  color: white;
+  text-decoration: none;
+}
+
+/* SECOND ROW CENTER ALIGN */
+.projects-container .project-card:nth-child(4) {
+  grid-column: 1 / 2;
+}
+
+.projects-container .project-card:nth-child(5) {
+  grid-column: 2 / 3;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+  .projects-container {
+    grid-template-columns: repeat(2,1fr);
+  }
+}
+
+@media(max-width:600px){
+  .projects-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+</style>
+
+
+<section id="education">
+<h2 class="section-title">Education</h2>
+
+<div style="max-width:900px;margin:auto;display:flex;flex-direction:column;gap:30px;">
+
+<div class="card edu" style="text-align:left;border-left:4px solid #5eead4;">
+<h3>PVG College of Engineering and Technology, SPPU</h3>
+<p style="color:#559b78;">Sep 2023 – June 2026</p>
+<p>Bachelor in Electronics and Telecommunication (Present)</p>
+</div>
+
+<div class="card edu" style="text-align:left;border-left:4px solid #6366f1;">
+<h3>Government Polytechnic Pune</h3>
+<p style="color:#53978c;">Sep 2020 – March 2023</p>
+<p>Diploma in Electrical Engineering – <b>84.73%</b></p>
+</div>
+
+<div class="card edu" style="text-align:left;border-left:4px solid #a855f7;">
+<h3>The Trinity High School, Pune</h3>
+<p style="color:#4ca149;">July 2013 – March 2020</p>
+<p>Maharashtra State Board – <b>88%</b></p>
+</div>
+
+</div>
+</section>
+
+<!-- RESUME SECTION -->
+<section id="resume">
+<h2 class="section-title">Resume</h2>
+
+<div style="max-width:900px;margin:auto;">
+
+<iframe src="https://drive.google.com/file/d/14E8djEr4EOk-l1JDEFVorlOdKE-Xk6xn/view?usp=drive_link" width="100%" height="500px" style="border-radius:15px;border:none;margin-bottom:20px; box-shadow:0 10px 30px rgba(0,0,0,0.5);"></iframe>
+
+<a href="https://drive.google.com/file/d/14E8djEr4EOk-l1JDEFVorlOdKE-Xk6xn/view?usp=drive_link" download class="btn glow" style="font-size:1rem;">
+📄 Download Resume
+</a>
+
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<h2 class="section-title">Contact</h2>
+
+<div style="max-width:700px;margin:auto;display:flex;flex-direction:column;gap:20px;">
+
+<div class="card" style="text-align:left;">
+<h3>📧 Email</h3>
+<p>prajwalavishwasrao423@gmail.com</p>
+</div>
+
+<div class="card" style="text-align:left;">
+<h3>📱 Phone</h3>
+<p>9579927699</p>
+</div>
+
+<div class="card" style="text-align:left;">
+<h3>📍 Location</h3>
+<p>Vishrantwadi, Pune-15 ,Maharashtra</p>
+</div>
+
+</div>
+</section>
+
+<script>
+function scrollToSection(id){
+  document.getElementById(id).scrollIntoView({behavior:'smooth'});
+}
+</script>
+
+</body>
+</html>
